@@ -79,6 +79,13 @@ input {
   padding: 24px 0 108px;
 }
 
+.site-footer,
+.site-footer-copy,
+.site-footer-meta {
+  display: flex;
+  gap: 16px;
+}
+
 .site-header {
   position: sticky;
   top: 0;
@@ -90,6 +97,43 @@ input {
   padding: 18px 0 22px;
   border-bottom: 1px solid var(--line-strong);
   backdrop-filter: blur(16px);
+}
+
+.site-footer {
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 72px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.site-footer-copy,
+.site-footer-meta {
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.site-footer-copy strong,
+.site-footer-meta a {
+  font-family: var(--font-ui);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+}
+
+.site-footer-copy span,
+.site-footer-meta span {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.site-footer-meta a {
+  color: var(--accent);
+}
+
+.site-footer-meta a:hover {
+  color: var(--text);
 }
 
 .header-rail,

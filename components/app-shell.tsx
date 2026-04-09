@@ -26,6 +26,25 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
       {children}
+      <footer className="site-footer">
+        <div className="site-footer-copy">
+          <strong>Tymofii Kalnytskyi</strong>
+          <span>CS &amp; AI Student @ Adelphi University</span>
+        </div>
+        <div className="site-footer-meta">
+          <a href="https://github.com/tymofiikalnytskyi" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/tym-kalnytskyi-15792721b/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn
+          </a>
+          <span>MIT - feel free to use this as a starting point for your own projects.</span>
+        </div>
+      </footer>
     </main>
   );
 }

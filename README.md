@@ -150,3 +150,13 @@ The app ships with a seeded demo repository called **Pulse Commerce**. This make
 ## Notes
 
 This environment did not have Node.js installed during implementation, so the codebase was built carefully but could not be fully runtime-verified here. The project structure, contracts, and setup are ready for install-and-run verification in a standard Node/Postgres environment.
+
+## Author
+
+**Tymofii Kalnytskyi**  
+CS & AI Student @ Adelphi University  
+[GitHub](https://github.com/tymofiikalnytskyi) · [LinkedIn](https://www.linkedin.com/in/tym-kalnytskyi-15792721b/)
+
+## License
+
+MIT - feel free to use this as a starting point for your own projects.
