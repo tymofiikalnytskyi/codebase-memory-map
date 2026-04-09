@@ -1129,6 +1129,24 @@ input[type="file"] {
   word-break: break-word;
 }
 
+.ghost-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.4);
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease, transform 140ms ease;
+}
+
+.ghost-chip:hover {
+  transform: translate(-1px, -1px);
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--text);
+}
+
 .file-detail-hero {
   margin-bottom: 24px;
 }
