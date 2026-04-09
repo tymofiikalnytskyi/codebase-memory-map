@@ -126,7 +126,7 @@ function scoreFile(query: string, file: FileRecord): { score: number; reasons: s
 export function searchRepository(query: string, files: FileRecord[]): SearchResult[] {
   const terms = expandTerms(query);
 
-  return files
+  const scoredResults = files
     .map((file) => {
       const { score, reasons } = scoreFile(query, file);
       const reasonSuffix =
@@ -144,7 +144,10 @@ export function searchRepository(query: string, files: FileRecord[]): SearchResu
             : file.summary
       } satisfies SearchResult;
     })
-    .filter((result) => result.score > 2.5)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 8);
+    .sort((a, b) => b.score - a.score);
+
+  const topScore = scoredResults[0]?.score ?? 0;
+  const minimumScore = Math.max(6, topScore * 0.22);
+
+  return scoredResults.filter((result) => result.score >= minimumScore).slice(0, 8);
 }
